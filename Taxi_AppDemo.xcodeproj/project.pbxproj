@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CF4165712E865C4700EE109E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CF41656D2E865C4700EE109E /* Assets.xcassets */; };
+		CF4165732E865C4700EE109E /* Taxi_AppDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF41656F2E865C4700EE109E /* Taxi_AppDemoApp.swift */; };
+		CF4165752E865C5D00EE109E /* UIExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4165742E865C5D00EE109E /* UIExtension.swift */; };
+		CF41657B2E865CB400EE109E /* NunitoSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF4165762E865CB400EE109E /* NunitoSans-Bold.ttf */; };
+		CF41657C2E865CB400EE109E /* NunitoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF41657A2E865CB400EE109E /* NunitoSans-SemiBold.ttf */; };
+		CF41657D2E865CB400EE109E /* NunitoSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF4165772E865CB400EE109E /* NunitoSans-ExtraBold.ttf */; };
+		CF41657E2E865CB400EE109E /* NunitoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF4165782E865CB400EE109E /* NunitoSans-Medium.ttf */; };
+		CF41657F2E865CB400EE109E /* NunitoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF4165792E865CB400EE109E /* NunitoSans-Regular.ttf */; };
+		CF4165812E865CD800EE109E /* taxi-driver-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = CF4165802E865CD800EE109E /* taxi-driver-Info.plist */; };
+		CF4165882E865DBE00EE109E /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CF4165872E865DBE00EE109E /* Launch Screen.storyboard */; };
+		CF41658A2E865F9600EE109E /* LanguageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4165892E865F9600EE109E /* LanguageView.swift */; };
+		CFB8DEF72E868A5B00908F7F /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB8DEF62E868A5B00908F7F /* WelcomeView.swift */; };
+		CFB8DEF92E868E2400908F7F /* MobileNumberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB8DEF82E868E2400908F7F /* MobileNumberView.swift */; };
+		CFB8DEFC2E869CFE00908F7F /* CountryPicker in Frameworks */ = {isa = PBXBuildFile; productRef = CFB8DEFB2E869CFE00908F7F /* CountryPicker */; };
+		CFB8DEFE2E86A33B00908F7F /* CountryPickerUi.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB8DEFD2E86A33B00908F7F /* CountryPickerUi.swift */; };
+		CFB8DF002E86A45D00908F7F /* OtpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB8DEFF2E86A45D00908F7F /* OtpView.swift */; };
+		CFB8DF022E86A46C00908F7F /* OtpTextFeild.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB8DF012E86A46C00908F7F /* OtpTextFeild.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CF41655F2E865C3400EE109E /* Taxi_AppDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Taxi_AppDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF41656D2E865C4700EE109E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CF41656F2E865C4700EE109E /* Taxi_AppDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Taxi_AppDemoApp.swift; sourceTree = "<group>"; };
+		CF4165742E865C5D00EE109E /* UIExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UIExtension.swift; path = ../UIExtension.swift; sourceTree = SOURCE_ROOT; };
+		CF4165762E865CB400EE109E /* NunitoSans-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-Bold.ttf"; sourceTree = "<group>"; };
+		CF4165772E865CB400EE109E /* NunitoSans-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-ExtraBold.ttf"; sourceTree = "<group>"; };
+		CF4165782E865CB400EE109E /* NunitoSans-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-Medium.ttf"; sourceTree = "<group>"; };
+		CF4165792E865CB400EE109E /* NunitoSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-Regular.ttf"; sourceTree = "<group>"; };
+		CF41657A2E865CB400EE109E /* NunitoSans-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		CF4165802E865CD800EE109E /* taxi-driver-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "taxi-driver-Info.plist"; sourceTree = "<group>"; };
+		CF4165872E865DBE00EE109E /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		CF4165892E865F9600EE109E /* LanguageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageView.swift; sourceTree = "<group>"; };
+		CFB8DEF62E868A5B00908F7F /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		CFB8DEF82E868E2400908F7F /* MobileNumberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileNumberView.swift; sourceTree = "<group>"; };
+		CFB8DEFD2E86A33B00908F7F /* CountryPickerUi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryPickerUi.swift; sourceTree = "<group>"; };
+		CFB8DEFF2E86A45D00908F7F /* OtpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtpView.swift; sourceTree = "<group>"; };
+		CFB8DF012E86A46C00908F7F /* OtpTextFeild.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtpTextFeild.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF41655C2E865C3400EE109E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFB8DEFC2E869CFE00908F7F /* CountryPicker in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CF4165562E865C3400EE109E = {
+			isa = PBXGroup;
+			children = (
+				CF4165702E865C4700EE109E /* Taxi_AppDemo */,
+				CF4165602E865C3400EE109E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CF4165602E865C3400EE109E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CF41655F2E865C3400EE109E /* Taxi_AppDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF4165702E865C4700EE109E /* Taxi_AppDemo */ = {
+			isa = PBXGroup;
+			children = (
+				CF4165802E865CD800EE109E /* taxi-driver-Info.plist */,
+				CF41656F2E865C4700EE109E /* Taxi_AppDemoApp.swift */,
+				CF4165852E865D3800EE109E /* View */,
+				CF4165842E865D1000EE109E /* Resources */,
+				CF4165832E865CFE00EE109E /* Component */,
+				CF4165822E865CF400EE109E /* Font */,
+				CF4165872E865DBE00EE109E /* Launch Screen.storyboard */,
+			);
+			path = Taxi_AppDemo;
+			sourceTree = "<group>";
+		};
+		CF4165822E865CF400EE109E /* Font */ = {
+			isa = PBXGroup;
+			children = (
+				CF4165762E865CB400EE109E /* NunitoSans-Bold.ttf */,
+				CF4165772E865CB400EE109E /* NunitoSans-ExtraBold.ttf */,
+				CF4165782E865CB400EE109E /* NunitoSans-Medium.ttf */,
+				CF4165792E865CB400EE109E /* NunitoSans-Regular.ttf */,
+				CF41657A2E865CB400EE109E /* NunitoSans-SemiBold.ttf */,
+			);
+			path = Font;
+			sourceTree = "<group>";
+		};
+		CF4165832E865CFE00EE109E /* Component */ = {
+			isa = PBXGroup;
+			children = (
+				CF4165742E865C5D00EE109E /* UIExtension.swift */,
+				CFB8DEFD2E86A33B00908F7F /* CountryPickerUi.swift */,
+				CFB8DF012E86A46C00908F7F /* OtpTextFeild.swift */,
+			);
+			path = Component;
+			sourceTree = "<group>";
+		};
+		CF4165842E865D1000EE109E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CF41656D2E865C4700EE109E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CF4165852E865D3800EE109E /* View */ = {
+			isa = PBXGroup;
+			children = (
+				CF4165862E865D4C00EE109E /* Login */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		CF4165862E865D4C00EE109E /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				CF4165892E865F9600EE109E /* LanguageView.swift */,
+				CFB8DEF62E868A5B00908F7F /* WelcomeView.swift */,
+				CFB8DEF82E868E2400908F7F /* MobileNumberView.swift */,
+				CFB8DEFF2E86A45D00908F7F /* OtpView.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CF41655E2E865C3400EE109E /* Taxi_AppDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF41656A2E865C3600EE109E /* Build configuration list for PBXNativeTarget "Taxi_AppDemo" */;
+			buildPhases = (
+				CF41655B2E865C3400EE109E /* Sources */,
+				CF41655C2E865C3400EE109E /* Frameworks */,
+				CF41655D2E865C3400EE109E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Taxi_AppDemo;
+			packageProductDependencies = (
+				CFB8DEFB2E869CFE00908F7F /* CountryPicker */,
+			);
+			productName = Taxi_AppDemo;
+			productReference = CF41655F2E865C3400EE109E /* Taxi_AppDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF4165572E865C3400EE109E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					CF41655E2E865C3400EE109E = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = CF41655A2E865C3400EE109E /* Build configuration list for PBXProject "Taxi_AppDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF4165562E865C3400EE109E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CFB8DEFA2E869CFE00908F7F /* XCRemoteSwiftPackageReference "CountryPicker" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CF4165602E865C3400EE109E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CF41655E2E865C3400EE109E /* Taxi_AppDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF41655D2E865C3400EE109E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF41657B2E865CB400EE109E /* NunitoSans-Bold.ttf in Resources */,
+				CF4165812E865CD800EE109E /* taxi-driver-Info.plist in Resources */,
+				CF4165882E865DBE00EE109E /* Launch Screen.storyboard in Resources */,
+				CF41657C2E865CB400EE109E /* NunitoSans-SemiBold.ttf in Resources */,
+				CF41657D2E865CB400EE109E /* NunitoSans-ExtraBold.ttf in Resources */,
+				CF41657E2E865CB400EE109E /* NunitoSans-Medium.ttf in Resources */,
+				CF41657F2E865CB400EE109E /* NunitoSans-Regular.ttf in Resources */,
+				CF4165712E865C4700EE109E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CF41655B2E865C3400EE109E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFB8DF002E86A45D00908F7F /* OtpView.swift in Sources */,
+				CFB8DF022E86A46C00908F7F /* OtpTextFeild.swift in Sources */,
+				CFB8DEF92E868E2400908F7F /* MobileNumberView.swift in Sources */,
+				CF41658A2E865F9600EE109E /* LanguageView.swift in Sources */,
+				CFB8DEFE2E86A33B00908F7F /* CountryPickerUi.swift in Sources */,
+				CF4165752E865C5D00EE109E /* UIExtension.swift in Sources */,
+				CF4165732E865C4700EE109E /* Taxi_AppDemoApp.swift in Sources */,
+				CFB8DEF72E868A5B00908F7F /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CF4165682E865C3600EE109E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CF4165692E865C3600EE109E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CF41656B2E865C3600EE109E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Main.Taxi-AppDemo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CF41656C2E865C3600EE109E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Main.Taxi-AppDemo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CF41655A2E865C3400EE109E /* Build configuration list for PBXProject "Taxi_AppDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF4165682E865C3600EE109E /* Debug */,
+				CF4165692E865C3600EE109E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF41656A2E865C3600EE109E /* Build configuration list for PBXNativeTarget "Taxi_AppDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF41656B2E865C3600EE109E /* Debug */,
+				CF41656C2E865C3600EE109E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CFB8DEFA2E869CFE00908F7F /* XCRemoteSwiftPackageReference "CountryPicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mobven/CountryPicker/";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CFB8DEFB2E869CFE00908F7F /* CountryPicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CFB8DEFA2E869CFE00908F7F /* XCRemoteSwiftPackageReference "CountryPicker" */;
+			productName = CountryPicker;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CF4165572E865C3400EE109E /* Project object */;
+}
